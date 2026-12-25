@@ -1,4 +1,30 @@
-# GitHub Repository Bootstrap
+# FamilyCareBeacon
+
+Family health-navigation workspace for organizing care records, appointments, medications, tests, and preventive-care tasks across family members, with service coordination and reminders.
+
+FamilyCareBeacon is a provisional working identity; it is not trademark-cleared and no external identifier is reserved.
+
+## Product overview
+
+The concept focuses on family-level organization and service navigation, not clinical advice. Health information remains subject to each person's consent and explicit access permissions; diagnosis and treatment decisions remain with healthcare professionals.
+
+## Product documentation
+
+- [Product Overview](docs/product-overview.md)
+- [Product Scope](docs/product-scope.md)
+- [Competitive Landscape](docs/competitive-landscape.md)
+- [Naming and Brand](docs/naming-and-brand.md)
+- [Discovery and Validation](docs/discovery-and-validation.md)
+- [Documentation Index](docs/README.md)
+
+## Current product status
+
+Customer validation, regulatory compliance, clinical effectiveness, and production readiness have not been established. Architecture, integrations, storage, deployment, and release decisions remain open.
+
+## Repository engineering baseline
+
+The sections below preserve the existing repository-template, adoption, and agent-governance guidance used by this repository.
+
 
 [GitHub Repository Bootstrap — repository template for AI agent pending-work recovery](https://mojtaba-arvin.github.io/github-repository-bootstrap/)
 
